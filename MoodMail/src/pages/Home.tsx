@@ -1,6 +1,6 @@
 import Moodinput from '@/components/Moodinput'
 import Moodoutput from '@/components/Moodoutput'
-import React,{useState} from 'react'
+import {useState} from 'react'
 
 const Home = () => {
 
